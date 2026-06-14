@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>طلب حذف الحساب - PharmaNil</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      background: #07090d;
+      color: #e0e0e0;
+      line-height: 1.8;
+    }
+    .container { max-width: 700px; margin: 0 auto; padding: 40px 20px; }
+    .header {
+      text-align: center;
+      padding: 40px 0;
+      border-bottom: 1px solid rgba(255, 30, 60, 0.2);
+      margin-bottom: 40px;
+    }
+    .header h1 { font-size: 32px; }
+    .header h1 span:first-child { color: #fff; }
+    .header h1 span:last-child { color: #ff1e3c; }
+    .header p { color: #7e8795; font-size: 14px; margin-top: 8px; }
+    h2 { color: #ff1e3c; font-size: 20px; margin: 32px 0 16px; padding-bottom: 8px; border-bottom: 1px solid rgba(255, 30, 60, 0.1); }
+    p { margin-bottom: 16px; color: #b8c0cc; }
+    ul { margin: 12px 0 20px 20px; }
+    li { margin-bottom: 8px; color: #b8c0cc; }
+    a { color: #ff1e3c; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .card {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+    .warning {
+      background: rgba(255, 152, 0, 0.08);
+      border: 1px solid rgba(255, 152, 0, 0.2);
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 24px;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .warning .icon { font-size: 24px; color: #ff9800; flex-shrink: 0; }
+    .warning p { color: #ffcc80; font-size: 13px; margin: 0; }
+    .btn {
+      display: inline-block;
+      background: #ff1e3c;
+      color: #fff;
+      padding: 14px 32px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 16px;
+      transition: background 0.2s;
+    }
+    .btn:hover { background: #d41a33; }
+    .info { color: #7e8795; font-size: 13px; text-align: center; margin-top: 16px; }
+    .footer { text-align: center; padding: 40px 0; border-top: 1px solid rgba(255, 30, 60, 0.1); margin-top: 40px; color: #5a6577; font-size: 13px; }
+    .lang-toggle { text-align: center; margin-bottom: 24px; }
+    .lang-toggle button {
+      background: rgba(255, 30, 60, 0.1);
+      border: 1px solid rgba(255, 30, 60, 0.3);
+      color: #ff1e3c;
+      padding: 8px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    .lang-toggle button:hover { background: rgba(255, 30, 60, 0.2); }
+    [lang="en"] { display: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="lang-toggle">
+      <button onclick="toggleLang()">English / العربية</button>
+    </div>
+
+    <div class="header">
+      <h1><span>Pharma</span><span>Nil</span></h1>
+      <p>نظام إدارة الصيدليات</p>
+    </div>
+
+    <!-- Arabic -->
+    <div lang="ar">
+      <h1 style="font-size:24px;color:#fff;margin-bottom:8px">طلب حذف الحساب</h1>
+      <p>لحذف حسابك وبياناتك من تطبيق PharmaNil، يرجى اتباع الخطوات أدناه.</p>
+
+      <div class="warning">
+        <div class="icon">⚠</div>
+        <div>
+          <strong style="color:#ff9800">تنبيه:</strong>
+          <p>هذا الإجراء لا يمكن التراجع عنه. سيتم حذف جميع بياناتك بما في ذلك المخزون والمبيعات والتقارير والمستخدمين المرتبطين بصيدليتك بشكل نهائي.</p>
+        </div>
+      </div>
+
+      <h2>طريقة الحذف</h2>
+      <div class="card">
+        <p style="font-size:15px;font-weight:bold;color:#fff">الخيار 1: من داخل التطبيق</p>
+        <ol style="margin-right:20px;margin-top:12px">
+          <li>افتح تطبيق PharmaNil</li>
+          <li>اذهب إلى <strong>الإعدادات</strong></li>
+          <li>اختر <strong>طلب حذف الحساب</strong></li>
+          <li>أدخل بريدك الإلكتروني للتواصل</li>
+          <li>اختر سبب الحذف (اختياري)</li>
+          <li>قم بتأكيد طلب الحذف</li>
+          <li>اضغط على <strong>إرسال طلب الحذف</strong></li>
+        </ol>
+        <p style="margin-top:16px">سيتم فتح بريد إلكتروني مرسل إلى فريق الدعم لمعالجة طلبك.</p>
+      </div>
+
+      <h2>بعد تقديم الطلب</h2>
+      <ul>
+        <li>سيتم معالجة طلبك خلال <strong>7 أيام عمل</strong>.</li>
+        <li>سيتم إرسال تأكيد بالحذف إلى بريدك الإلكتروني.</li>
+        <li>بعد الحذف، لا يمكن استعادة أي بيانات.</li>
+      </ul>
+
+      <h2>تواصل معنا</h2>
+      <p>للاستفسار عن طلب حذف الحساب، يرجى التواصل عبر:</p>
+      <ul>
+        <li>البريد الإلكتروني: <a href="mailto:walieldeenmowyia@gmail.com">walieldeenmowyia@gmail.com</a></li>
+        <li>واتساب: <a href="https://wa.me/249907055504">+249907055504</a></li>
+      </ul>
+
+      <div style="text-align:center;margin-top:32px">
+        <a href="mailto:walieldeenmowyia@gmail.com?subject=Account%20Deletion%20Request%20-%20PharmaNil&body=Please%20delete%20my%20PharmaNil%20account%20and%20all%20associated%20data.%0A%0AMy%20email%3A%20%5Byour%20email%5D%0AReason%3A%20%5Boptional%5D" class="btn">إرسال طلب الحذف عبر البريد</a>
+        <p class="info">أو استخدم الخيار المدمج داخل التطبيق</p>
+      </div>
+    </div>
+
+    <!-- English -->
+    <div lang="en">
+      <h1 style="font-size:24px;color:#fff;margin-bottom:8px">Account Deletion Request</h1>
+      <p>To delete your account and data from PharmaNil, please follow the steps below.</p>
+
+      <div class="warning">
+        <div class="icon">⚠</div>
+        <div>
+          <strong style="color:#ff9800">Warning:</strong>
+          <p>This action cannot be undone. All your data including inventory, sales, reports, and associated users will be permanently deleted.</p>
+        </div>
+      </div>
+
+      <h2>How to Delete</h2>
+      <div class="card">
+        <p style="font-size:15px;font-weight:bold;color:#fff">Option 1: From the App</p>
+        <ol style="margin-left:20px;margin-top:12px">
+          <li>Open PharmaNil app</li>
+          <li>Go to <strong>Settings</strong></li>
+          <li>Select <strong>Delete Account</strong></li>
+          <li>Enter your contact email</li>
+          <li>Provide a reason (optional)</li>
+          <li>Confirm deletion</li>
+          <li>Tap <strong>Send Deletion Request</strong></li>
+        </ol>
+        <p style="margin-top:16px">An email will open addressed to our support team to process your request.</p>
+      </div>
+
+      <h2>After Submitting</h2>
+      <ul>
+        <li>Your request will be processed within <strong>7 business days</strong>.</li>
+        <li>A confirmation email will be sent to you upon completion.</li>
+        <li>Once deleted, data cannot be recovered.</li>
+      </ul>
+
+      <h2>Contact Us</h2>
+      <p>For questions about account deletion, please contact us:</p>
+      <ul>
+        <li>Email: <a href="mailto:walieldeenmowyia@gmail.com">walieldeenmowyia@gmail.com</a></li>
+        <li>WhatsApp: <a href="https://wa.me/249907055504">+249907055504</a></li>
+      </ul>
+
+      <div style="text-align:center;margin-top:32px">
+        <a href="mailto:walieldeenmowyia@gmail.com?subject=Account%20Deletion%20Request%20-%20PharmaNil&body=Please%20delete%20my%20PharmaNil%20account%20and%20all%20associated%20data.%0A%0AMy%20email%3A%20%5Byour%20email%5D%0AReason%3A%20%5Boptional%5D" class="btn">Send Deletion Request via Email</a>
+        <p class="info">Or use the built-in option inside the app</p>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p>PharmaNil &copy; 2026 - جميع الحقوق محفوظة</p>
+    </div>
+  </div>
+
+  <script>
+    function toggleLang() {
+      const ar = document.querySelectorAll('[lang="ar"]');
+      const en = document.querySelectorAll('[lang="en"]');
+      const isAr = ar[0].style.display !== 'none';
+      ar.forEach(el => el.style.display = isAr ? 'none' : 'block');
+      en.forEach(el => el.style.display = isAr ? 'block' : 'none');
+      document.documentElement.dir = isAr ? 'ltr' : 'rtl';
+    }
+  </script>
+</body>
+</html>
